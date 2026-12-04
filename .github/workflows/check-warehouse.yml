@@ -1,0 +1,26 @@
+name: Build and verify warehouse
+on:
+  push:
+    paths: ['Warehouse_DevOps.zip', '.github/workflows/check-warehouse.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  warehouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract coursework
+        run: unzip -o Warehouse_DevOps.zip -d devops -x '.github/*'
+      - name: Verify Docker Compose
+        id: check
+        working-directory: devops
+        run: python3 checks/verify.py
+      - name: Publish project and running checks
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- devops
+          if ! git diff --cached --quiet; then git commit -m 'Publish warehouse services and Compose verification'; git push; fi
