@@ -1,0 +1,54 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: warehouse
+      POSTGRES_USER: warehouse
+      POSTGRES_PASSWORD: ${WAREHOUSE_DB_PASSWORD:-warehouse_demo}
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/10-products.sql:ro
+    networks: [storage]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U warehouse -d warehouse"]
+      interval: 3s
+      timeout: 3s
+      retries: 25
+  inventory:
+    build: ./services/inventory
+    environment:
+      ConnectionStrings__Warehouse: "Host=db;Database=warehouse;Username=warehouse;Password=${WAREHOUSE_DB_PASSWORD:-warehouse_demo}"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [app, storage]
+  movements:
+    build: ./services/movements
+    environment:
+      InventoryUrl: http://inventory:8080
+    depends_on: [inventory]
+    networks: [app]
+  reports:
+    build: ./services/reports
+    environment:
+      InventoryUrl: http://inventory:8080
+      ReportsDirectory: /data/reports
+    volumes:
+      - report_files:/data/reports
+    depends_on: [inventory]
+    networks: [app]
+  gateway:
+    image: nginx:stable-alpine
+    ports:
+      - "127.0.0.1:${WAREHOUSE_PORT:-8080}:8080"
+    volumes:
+      - ./gateway/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on: [inventory, movements, reports]
+    networks: [app]
+volumes:
+  db_data:
+  report_files:
+networks:
+  app:
+  storage:
+

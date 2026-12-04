@@ -1,0 +1,605 @@
+$ docker compose -p warehouse-check-cebf462c -f docker-compose.yml up -d --build
+ Image postgres:16 Pulling 
+ Image nginx:stable-alpine Pulling 
+ b127155b7468 Pulling fs layer 0B
+ 6b9af336fec6 Pulling fs layer 0B
+ 1744e1e40983 Pulling fs layer 0B
+ 9ef7ac29ea91 Pulling fs layer 0B
+ 0a2538e70241 Pulling fs layer 0B
+ 881fc932939e Pulling fs layer 0B
+ a15837cd0279 Pulling fs layer 0B
+ 4e8f70fb44a1 Pulling fs layer 0B
+ cfa3776983f1 Pulling fs layer 0B
+ 40748add9f4f Pulling fs layer 0B
+ e91b6b814ba6 Pulling fs layer 0B
+ c362828e9ca3 Pulling fs layer 0B
+ 46e4f78fd254 Pulling fs layer 0B
+ 9be9d0609035 Pulling fs layer 0B
+ cc2ed79b34db Pulling fs layer 0B
+ 72bd85048465 Pulling fs layer 0B
+ 34ff39ac908b Pulling fs layer 0B
+ 1be8baae3c53 Pulling fs layer 0B
+ 111f378001d9 Pulling fs layer 0B
+ 91d82016f303 Pulling fs layer 0B
+ 3b9319a24e33 Pulling fs layer 0B
+ 4e8f70fb44a1 Download complete 0B
+ 9be9d0609035 Download complete 0B
+ 1744e1e40983 Download complete 0B
+ 72bd85048465 Download complete 0B
+ e91b6b814ba6 Download complete 0B
+ 9ef7ac29ea91 Download complete 0B
+ a15837cd0279 Downloading 1.21kB
+ 46e4f78fd254 Download complete 0B
+ b127155b7468 Downloading 2.097MB
+ 6b9af336fec6 Download complete 0B
+ 881fc932939e Downloading 3.854MB
+ 3b9319a24e33 Downloading 5.243MB
+ a15837cd0279 Download complete 0B
+ b127155b7468 Downloading 20.31MB
+ cfa3776983f1 Download complete 0B
+ 40748add9f4f Downloading 28.31MB
+ 0a2538e70241 Download complete 0B
+ cc2ed79b34db Download complete 0B
+ 91d82016f303 Download complete 0B
+ c362828e9ca3 Download complete 0B
+ 111f378001d9 Downloading 5.243MB
+ 34ff39ac908b Download complete 0B
+ 1be8baae3c53 Download complete 0B
+ 3b9319a24e33 Downloading 38.8MB
+ 40748add9f4f Downloading 29.84MB
+ 111f378001d9 Downloading 8.204MB
+ 881fc932939e Downloading 3.854MB
+ b127155b7468 Downloading 20.31MB
+ b2bd73ebb7c4 Downloading 21.3kB
+ 111f378001d9 Downloading 8.204MB
+ 3b9319a24e33 Downloading 54.53MB
+ 636bc81cf18f Downloading 6.064MB
+ 40748add9f4f Downloading 29.84MB
+ b127155b7468 Downloading 20.31MB
+ b2bd73ebb7c4 Downloading 21.3kB
+ 881fc932939e Downloading 3.854MB
+ b127155b7468 Downloading 20.31MB
+ b2bd73ebb7c4 Downloading 21.3kB
+ 327442b4f62b Downloading 864.8kB
+ 881fc932939e Downloading 3.854MB
+ 7aa47411d7c7 Downloading 52.15kB
+ 111f378001d9 Downloading 8.204MB
+ 3b9319a24e33 Downloading 71.3MB
+ 636bc81cf18f Downloading 6.064MB
+ 40748add9f4f Downloading 29.84MB
+ 327442b4f62b Download complete 0B
+ 636bc81cf18f Download complete 0B
+ 881fc932939e Download complete 0B
+ 40748add9f4f Download complete 0B
+ 7aa47411d7c7 Download complete 0B
+ b127155b7468 Download complete 0B
+ 111f378001d9 Download complete 0B
+ 3b9319a24e33 Downloading 107MB
+ b2bd73ebb7c4 Download complete 0B
+ 881fc932939e Extracting 1B
+ 40748add9f4f Extracting 1B
+ 3b9319a24e33 Downloading 119.1MB
+ 40748add9f4f Extracting 1B
+ 3b9319a24e33 Downloading 119.1MB
+ 40748add9f4f Extracting 1B
+ 3b9319a24e33 Downloading 119.1MB
+ 40748add9f4f Extracting 1B
+ 3b9319a24e33 Downloading 119.1MB
+ 881fc932939e Pull complete 0B
+ 40748add9f4f Extracting 1B
+ 3b9319a24e33 Downloading 119.1MB
+ 40748add9f4f Pull complete 0B
+ 3b9319a24e33 Downloading 119.1MB
+ 3b9319a24e33 Download complete 0B
+ e91b6b814ba6 Extracting 1B
+ 6b9af336fec6 Extracting 1B
+ 1be8baae3c53 Pull complete 0B
+ 4e8f70fb44a1 Pull complete 0B
+ 1744e1e40983 Pull complete 0B
+ 9ef7ac29ea91 Pull complete 0B
+ e91b6b814ba6 Pull complete 0B
+ 6b9af336fec6 Pull complete 0B
+ 46e4f78fd254 Pull complete 0B
+ a15837cd0279 Pull complete 0B
+ 0a2538e70241 Pull complete 0B
+ b127155b7468 Extracting 1B
+ 111f378001d9 Extracting 1B
+ b127155b7468 Extracting 1B
+ 111f378001d9 Extracting 1B
+ 9be9d0609035 Pull complete 0B
+ b127155b7468 Extracting 1B
+ 72bd85048465 Pull complete 0B
+ c362828e9ca3 Pull complete 0B
+ 111f378001d9 Pull complete 0B
+ 3b9319a24e33 Extracting 1B
+ b127155b7468 Pull complete 0B
+ Image nginx:stable-alpine Pulled 
+ 3b9319a24e33 Extracting 1B
+ 3b9319a24e33 Extracting 1B
+ 3b9319a24e33 Extracting 1B
+ 3b9319a24e33 Extracting 1B
+ 3b9319a24e33 Extracting 1B
+ 3b9319a24e33 Extracting 1B
+ 3b9319a24e33 Extracting 1B
+ 3b9319a24e33 Extracting 1B
+ 3b9319a24e33 Extracting 1B
+ 3b9319a24e33 Extracting 1B
+ 3b9319a24e33 Extracting 2B
+ 3b9319a24e33 Extracting 2B
+ cc2ed79b34db Pull complete 0B
+ 91d82016f303 Extracting 1B
+ 34ff39ac908b Pull complete 0B
+ 3b9319a24e33 Pull complete 0B
+ cfa3776983f1 Pull complete 0B
+ 91d82016f303 Pull complete 0B
+ Image postgres:16 Pulled 
+ Image warehouse-check-cebf462c-inventory Building 
+ Image warehouse-check-cebf462c-movements Building 
+ Image warehouse-check-cebf462c-reports Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.81kB done
+#1 DONE 0.0s
+
+#2 [reports internal] load build definition from Dockerfile
+#2 transferring dockerfile: 445B 0.0s done
+#2 DONE 0.0s
+
+#3 [inventory internal] load build definition from Dockerfile
+#3 transferring dockerfile: 393B 0.0s done
+#3 DONE 0.0s
+
+#4 [movements internal] load build definition from Dockerfile
+#4 transferring dockerfile: 393B 0.0s done
+#4 DONE 0.0s
+
+#5 [reports internal] load metadata for mcr.microsoft.com/dotnet/aspnet:8.0
+#5 DONE 0.1s
+
+#6 [inventory internal] load metadata for mcr.microsoft.com/dotnet/sdk:8.0
+#6 DONE 0.2s
+
+#7 [movements internal] load .dockerignore
+#7 transferring context: 51B done
+#7 DONE 0.0s
+
+#8 [reports internal] load .dockerignore
+#8 transferring context: 51B done
+#8 DONE 0.0s
+
+#9 [inventory internal] load .dockerignore
+#9 transferring context: 51B done
+#9 DONE 0.0s
+
+#10 [reports internal] load build context
+#10 transferring context: 2.14kB done
+#10 DONE 0.0s
+
+#11 [inventory internal] load build context
+#11 transferring context: 5.62kB done
+#11 DONE 0.0s
+
+#12 [movements internal] load build context
+#12 transferring context: 1.88kB done
+#12 DONE 0.0s
+
+#13 [reports stage-1 1/3] FROM mcr.microsoft.com/dotnet/aspnet:8.0@sha256:dccacae9e0e103b5d3ba5fbe442dd8d3316b990cd8f2ec9be0a0ec9db0c0e520
+#13 resolve mcr.microsoft.com/dotnet/aspnet:8.0@sha256:dccacae9e0e103b5d3ba5fbe442dd8d3316b990cd8f2ec9be0a0ec9db0c0e520 0.0s done
+#13 sha256:0d099b7bcd26c8f44b1081014a338185b56ab5250e2198dad6e72b4ee4788c84 168B / 168B 0.0s done
+#13 sha256:f26de69052514f28f47b02cad86c0e05a2955b40ccf54f92c9b5c5babde4cecd 3.37kB / 3.37kB 0.1s done
+#13 sha256:3dbd850ecee8cd370064dda536d7705d29666852c322ccfc7bbc1e6876b56f31 11.46MB / 11.46MB 0.1s done
+#13 sha256:3dbd850ecee8cd370064dda536d7705d29666852c322ccfc7bbc1e6876b56f31 11.46MB / 11.46MB 0.1s done
+#13 sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 31.46MB / 33.15MB 0.2s
+#13 sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 19.18MB / 19.18MB 0.2s
+#13 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 24.12MB / 28.25MB 0.2s
+#13 sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 33.15MB / 33.15MB 0.3s
+#13 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 28.25MB / 28.25MB 0.3s
+#13 sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 33.15MB / 33.15MB 0.5s done
+#13 sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 33.15MB / 33.15MB 0.5s done
+#13 sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 19.18MB / 19.18MB 0.6s done
+#13 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 28.25MB / 28.25MB 0.6s done
+#13 extracting sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3
+#13 extracting sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 0.7s done
+#13 extracting sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805
+#13 extracting sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 0.2s done
+#13 extracting sha256:1686d64e92be3fdfbb742b8868cbbd0fb103a5afed4f4f3d369b97c65de8f805 0.2s done
+#13 extracting sha256:f26de69052514f28f47b02cad86c0e05a2955b40ccf54f92c9b5c5babde4cecd done
+#13 extracting sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f
+#13 extracting sha256:b7f13f868967b3114809277e7f3b231178346cd20361e83bc321791419e32a9f 0.6s done
+#13 extracting sha256:0d099b7bcd26c8f44b1081014a338185b56ab5250e2198dad6e72b4ee4788c84
+#13 extracting sha256:0d099b7bcd26c8f44b1081014a338185b56ab5250e2198dad6e72b4ee4788c84 0.4s done
+#13 extracting sha256:3dbd850ecee8cd370064dda536d7705d29666852c322ccfc7bbc1e6876b56f31 0.1s done
+#13 DONE 2.7s
+
+#14 [reports build 1/6] FROM mcr.microsoft.com/dotnet/sdk:8.0@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5
+#14 resolve mcr.microsoft.com/dotnet/sdk:8.0@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5 0.0s done
+#14 sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc 17.45MB / 17.45MB 0.5s done
+#14 sha256:4e3c5ad781837cec17fc44f52d91c735bd8345a7abfa23934c78e8ebdcced04d 2.75kB / 2.75kB 0.1s done
+#14 sha256:1eff008c0f274151c9e686438096182bf9908d0dd37aa9584e35a8e670e95069 17.68MB / 17.68MB 0.3s done
+#14 sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 182.55MB / 182.55MB 1.9s done
+#14 sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1 31.91MB / 31.91MB 0.3s done
+#14 extracting sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1
+#14 extracting sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1 0.5s done
+#14 extracting sha256:bb3a6672c10a787fdb511babd8d3ca0aadf83d31d662047cb5e118f09b4be9a1 0.5s done
+#14 extracting sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698
+#14 extracting sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 2.3s done
+#14 extracting sha256:760fc116676481682ba391e2bab0deff494614e43a8f24197c4f025068ddb698 2.3s done
+#14 extracting sha256:1eff008c0f274151c9e686438096182bf9908d0dd37aa9584e35a8e670e95069
+#14 extracting sha256:1eff008c0f274151c9e686438096182bf9908d0dd37aa9584e35a8e670e95069 0.4s done
+#14 extracting sha256:1eff008c0f274151c9e686438096182bf9908d0dd37aa9584e35a8e670e95069 0.4s done
+#14 extracting sha256:4e3c5ad781837cec17fc44f52d91c735bd8345a7abfa23934c78e8ebdcced04d 0.1s done
+#14 extracting sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc
+#14 extracting sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc 0.2s done
+#14 extracting sha256:d43dbee8fa15d93659e0d866836b69857ecdcc726f9481eacf1fee88441013bc 0.2s done
+#14 DONE 6.2s
+
+#15 [reports build 2/6] WORKDIR /src
+#15 ...
+
+#16 [reports stage-1 2/3] WORKDIR /app
+#16 DONE 6.0s
+
+#15 [reports build 2/6] WORKDIR /src
+#15 DONE 5.3s
+
+#17 [movements build 3/6] COPY Movements.csproj .
+#17 DONE 0.0s
+
+#18 [inventory build 3/6] COPY Inventory.csproj .
+#18 DONE 0.0s
+
+#19 [reports build 3/6] COPY Reports.csproj .
+#19 DONE 0.0s
+
+#20 [reports build 4/6] RUN dotnet restore Reports.csproj
+#20 0.971   Determining projects to restore...
+#20 1.265   Restored /src/Reports.csproj (in 57 ms).
+#20 DONE 1.3s
+
+#21 [reports build 5/6] COPY . .
+#21 DONE 0.0s
+
+#22 [movements build 4/6] RUN dotnet restore Movements.csproj
+#22 0.937   Determining projects to restore...
+#22 1.315   Restored /src/Movements.csproj (in 55 ms).
+#22 DONE 1.4s
+
+#23 [movements build 5/6] COPY . .
+#23 DONE 0.0s
+
+#24 [reports build 6/6] RUN dotnet publish --no-restore -c Release -o /out
+#24 ...
+
+#25 [inventory build 4/6] RUN dotnet restore Inventory.csproj
+#25 0.889   Determining projects to restore...
+#25 1.953   Restored /src/Inventory.csproj (in 738 ms).
+#25 DONE 2.1s
+
+#26 [inventory build 5/6] COPY . .
+#26 DONE 0.0s
+
+#27 [inventory build 6/6] RUN dotnet publish --no-restore -c Release -o /out
+#27 ...
+
+#24 [reports build 6/6] RUN dotnet publish --no-restore -c Release -o /out
+#24 3.405   Reports -> /src/bin/Release/net8.0/Reports.dll
+#24 3.428   Reports -> /out/
+#24 DONE 3.5s
+
+#28 [movements build 6/6] RUN dotnet publish --no-restore -c Release -o /out
+#28 3.429   Movements -> /src/bin/Release/net8.0/Movements.dll
+#28 3.462   Movements -> /out/
+#28 DONE 3.6s
+
+#27 [inventory build 6/6] RUN dotnet publish --no-restore -c Release -o /out
+#27 ...
+
+#29 [reports stage-1 3/4] COPY --from=build /out .
+#29 DONE 0.0s
+
+#30 [movements stage-1 3/3] COPY --from=build /out .
+#30 DONE 0.0s
+
+#31 [reports stage-1 4/4] RUN mkdir -p /data/reports && chown app:app /data/reports
+#31 DONE 0.2s
+
+#32 [movements] exporting to image
+#32 exporting layers 0.1s done
+#32 exporting manifest sha256:2187bbf5fdfa22978fcfd163580b88bc222fda5cfc3e4f48251a76ec0f8720ca done
+#32 exporting config sha256:cb8977c3c706e2765edf8746736e89de99dfc988587ed210f564b7e8309a466c done
+#32 exporting attestation manifest sha256:0db59ba8273839699461ddbf74071ef481aa4fdd6fce02f0a19e7b9ca15361d1 0.0s done
+#32 exporting manifest list sha256:26719e527c619b7ade9758f779a0b2192bb9f611745f3a0785a6cd0a3d10e098 0.0s done
+#32 naming to docker.io/library/warehouse-check-cebf462c-movements:latest
+#32 naming to docker.io/library/warehouse-check-cebf462c-movements:latest done
+#32 unpacking to docker.io/library/warehouse-check-cebf462c-movements:latest 0.0s done
+#32 DONE 0.1s
+
+#33 [reports] exporting to image
+#33 exporting layers 0.1s done
+#33 exporting manifest sha256:2cd3d4cfea649bfe677b621d8696067586a370caedf980d232a53d0af9a559fd done
+#33 exporting config sha256:d723dc57977bca8ad9c339162cbc7f14d9060130d40b854d070169c889f37337 done
+#33 exporting attestation manifest sha256:4de54769009a83d5f703b2bbe46473e5ed80d9417399a17ae0bc898da658c600 0.0s done
+#33 exporting manifest list sha256:11c234af4ef97630f7a93faf3537433818d6a271042bebbabe0c71323848c0cd done
+#33 naming to docker.io/library/warehouse-check-cebf462c-reports:latest done
+#33 unpacking to docker.io/library/warehouse-check-cebf462c-reports:latest 0.0s done
+#33 DONE 0.1s
+
+#34 [movements] resolving provenance for metadata file
+#34 DONE 0.0s
+
+#35 [reports] resolving provenance for metadata file
+#35 DONE 0.0s
+
+#27 [inventory build 6/6] RUN dotnet publish --no-restore -c Release -o /out
+#27 3.494   Inventory -> /src/bin/Release/net8.0/Inventory.dll
+#27 3.517   Inventory -> /out/
+#27 DONE 3.6s
+
+#36 [inventory stage-1 3/3] COPY --from=build /out .
+#36 DONE 0.0s
+
+#37 [inventory] exporting to image
+#37 exporting layers 0.1s done
+#37 exporting manifest sha256:9ec07d67cfda277fb7d318781324c43eb413bcdc67973d74cf45a26b55638179 done
+#37 exporting config sha256:a10305c4ab94ef00399826651f365bfd7ed714299ec6d11aa0278261d4e94469 done
+#37 exporting attestation manifest sha256:5ce3993f2b591e6ca9baa79ecfc8dc28c1bd07dee6ba114440358c64770e6b90 done
+#37 exporting manifest list sha256:6c2cc6d9620185cd98f6a044f1c79f59a8b269b5a5b674d86e69666e550990eb done
+#37 naming to docker.io/library/warehouse-check-cebf462c-inventory:latest done
+#37 unpacking to docker.io/library/warehouse-check-cebf462c-inventory:latest 0.0s done
+#37 DONE 0.1s
+
+#38 [inventory] resolving provenance for metadata file
+#38 DONE 0.0s
+ Image warehouse-check-cebf462c-movements Built 
+ Image warehouse-check-cebf462c-reports Built 
+ Image warehouse-check-cebf462c-inventory Built 
+ Network warehouse-check-cebf462c_storage Creating 
+ Network warehouse-check-cebf462c_storage Created 
+ Network warehouse-check-cebf462c_app Creating 
+ Network warehouse-check-cebf462c_app Created 
+ Volume warehouse-check-cebf462c_db_data Creating 
+ Volume warehouse-check-cebf462c_db_data Created 
+ Volume warehouse-check-cebf462c_report_files Creating 
+ Volume warehouse-check-cebf462c_report_files Created 
+ Container warehouse-check-cebf462c-db-1 Creating 
+ Container warehouse-check-cebf462c-db-1 Created 
+ Container warehouse-check-cebf462c-inventory-1 Creating 
+ Container warehouse-check-cebf462c-inventory-1 Created 
+ Container warehouse-check-cebf462c-reports-1 Creating 
+ Container warehouse-check-cebf462c-movements-1 Creating 
+ Container warehouse-check-cebf462c-movements-1 Created 
+ Container warehouse-check-cebf462c-reports-1 Created 
+ Container warehouse-check-cebf462c-gateway-1 Creating 
+ Container warehouse-check-cebf462c-gateway-1 Created 
+ Container warehouse-check-cebf462c-db-1 Starting 
+ Container warehouse-check-cebf462c-db-1 Started 
+ Container warehouse-check-cebf462c-db-1 Waiting 
+ Container warehouse-check-cebf462c-db-1 Healthy 
+ Container warehouse-check-cebf462c-inventory-1 Starting 
+ Container warehouse-check-cebf462c-inventory-1 Started 
+ Container warehouse-check-cebf462c-reports-1 Starting 
+ Container warehouse-check-cebf462c-movements-1 Starting 
+ Container warehouse-check-cebf462c-reports-1 Started 
+ Container warehouse-check-cebf462c-movements-1 Started 
+ Container warehouse-check-cebf462c-gateway-1 Starting 
+ Container warehouse-check-cebf462c-gateway-1 Started
+$ docker compose -p warehouse-check-cebf462c -f docker-compose.yml ps
+NAME                                   IMAGE                                COMMAND                  SERVICE     CREATED         STATUS                   PORTS
+warehouse-check-cebf462c-db-1          postgres:16                          "docker-entrypoint.s…"   db          5 seconds ago   Up 4 seconds (healthy)   5432/tcp
+warehouse-check-cebf462c-gateway-1     nginx:stable-alpine                  "/docker-entrypoint.…"   gateway     5 seconds ago   Up Less than a second    80/tcp, 127.0.0.1:37699->8080/tcp
+warehouse-check-cebf462c-inventory-1   warehouse-check-cebf462c-inventory   "dotnet Inventory.dll"   inventory   5 seconds ago   Up Less than a second    8080/tcp
+warehouse-check-cebf462c-movements-1   warehouse-check-cebf462c-movements   "dotnet Movements.dll"   movements   5 seconds ago   Up Less than a second    8080/tcp
+warehouse-check-cebf462c-reports-1     warehouse-check-cebf462c-reports     "dotnet Reports.dll"     reports     5 seconds ago   Up Less than a second    8080/tcp
+POST /products  {"name": "USB cable", "quantity": 10, "unit": "pcs"}
+HTTP 201  {"id":1,"name":"USB cable","quantity":10,"unit":"pcs"}
+GET /products/1  
+HTTP 200  {"id":1,"name":"USB cable","quantity":10,"unit":"pcs"}
+GET /products  
+HTTP 200  [{"id":1,"name":"USB cable","quantity":10,"unit":"pcs"}]
+PUT /products/1  {"name": "USB-C cable", "quantity": 12, "unit": "pcs"}
+HTTP 200  {"id":1,"name":"USB-C cable","quantity":12,"unit":"pcs"}
+POST /movements  {"productId": 1, "type": "receipt", "quantity": 5}
+HTTP 200  {"productId":1,"delta":5,"before":12,"after":17}
+POST /movements  {"productId": 1, "type": "issue", "quantity": 4}
+HTTP 200  {"productId":1,"delta":-4,"before":17,"after":13}
+POST /movements  {"productId": 1, "type": "issue", "quantity": 14}
+HTTP 409  "Quantity outside the allowed range."
+POST /reports  
+HTTP 201  {"id":"3e7d4b1e-dbe5-427c-a188-a5eb478f6c6e","createdAt":"2026-12-04T19:50:19.3491417+00:00","productCount":1,"products":[{"id":1,"name":"USB-C cable","quantity":13,"unit":"pcs"}]}
+$ docker compose -p warehouse-check-cebf462c -f docker-compose.yml logs --no-color --tail 20
+reports-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+gateway-1    | /docker-entrypoint.sh: Configuration complete; ready for start up
+db-1         | 
+gateway-1    | 2026/12/04 19:50:18 [notice] 1#1: using the "epoll" event method
+db-1         | 
+gateway-1    | 2026/12/04 19:50:18 [notice] 1#1: nginx/1.30.8
+reports-1    |       Request starting HTTP/1.1 POST http://reports:8080/reports - application/json 0
+gateway-1    | 2026/12/04 19:50:18 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+movements-1  | info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+gateway-1    | 2026/12/04 19:50:18 [notice] 1#1: OS: Linux 7.0.0-1020-azure
+movements-1  |       Request starting HTTP/1.1 POST http://movements:8080/movements - application/json 49
+reports-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+movements-1  | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+reports-1    |       Executing endpoint 'HTTP: POST /reports'
+db-1         | waiting for server to shut down...2026-12-04 19:50:15.804 UTC [48] LOG:  received fast shutdown request
+reports-1    | info: System.Net.Http.HttpClient.inventory.LogicalHandler[100]
+gateway-1    | 2026/12/04 19:50:18 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 65536:65536
+reports-1    |       Start processing HTTP request GET http://inventory:8080/products
+gateway-1    | 2026/12/04 19:50:18 [notice] 1#1: start worker processes
+reports-1    | info: System.Net.Http.HttpClient.inventory.ClientHandler[100]
+reports-1    |       Sending HTTP request GET http://inventory:8080/products
+reports-1    | info: System.Net.Http.HttpClient.inventory.ClientHandler[101]
+reports-1    |       Received HTTP response headers after 15.8691ms - 200
+reports-1    | info: System.Net.Http.HttpClient.inventory.LogicalHandler[101]
+reports-1    |       End processing HTTP request after 22.5665ms - 200
+reports-1    | info: Microsoft.AspNetCore.Http.Result.CreatedResult[1]
+reports-1    |       Setting HTTP status code 201.
+inventory-1  | info: Microsoft.AspNetCore.Http.Result.ConflictObjectResult[1]
+reports-1    | info: Microsoft.AspNetCore.Http.Result.CreatedResult[3]
+inventory-1  |       Setting HTTP status code 409.
+db-1         | .2026-12-04 19:50:15.804 UTC [48] LOG:  aborting any active transactions
+inventory-1  | info: Microsoft.AspNetCore.Http.Result.ConflictObjectResult[3]
+db-1         | 2026-12-04 19:50:15.806 UTC [48] LOG:  background worker "logical replication launcher" (PID 54) exited with exit code 1
+db-1         | 2026-12-04 19:50:15.806 UTC [49] LOG:  shutting down
+db-1         | 2026-12-04 19:50:15.806 UTC [49] LOG:  checkpoint starting: shutdown immediate
+db-1         | 2026-12-04 19:50:15.896 UTC [49] LOG:  checkpoint complete: wrote 939 buffers (5.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.079 s, sync=0.011 s, total=0.090 s; sync files=304, longest=0.010 s, average=0.001 s; distance=4363 kB, estimate=4363 kB; lsn=0/19476A8, redo lsn=0/19476A8
+db-1         | 2026-12-04 19:50:15.903 UTC [48] LOG:  database system is shut down
+db-1         |  done
+db-1         | server stopped
+db-1         | 
+db-1         | PostgreSQL init process complete; ready for start up.
+db-1         | 
+db-1         | 2026-12-04 19:50:15.919 UTC [1] LOG:  starting PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+db-1         | 2026-12-04 19:50:15.919 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+db-1         | 2026-12-04 19:50:15.919 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+db-1         | 2026-12-04 19:50:15.920 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+db-1         | 2026-12-04 19:50:15.922 UTC [66] LOG:  database system was shut down at 2026-12-04 19:50:15 UTC
+movements-1  |       Executing endpoint 'HTTP: POST /movements'
+movements-1  | info: System.Net.Http.HttpClient.inventory.LogicalHandler[100]
+movements-1  |       Start processing HTTP request POST http://inventory:8080/internal/products/1/movements
+movements-1  | info: System.Net.Http.HttpClient.inventory.ClientHandler[100]
+movements-1  |       Sending HTTP request POST http://inventory:8080/internal/products/1/movements
+movements-1  | info: System.Net.Http.HttpClient.inventory.ClientHandler[101]
+movements-1  |       Received HTTP response headers after 3.472ms - 409
+inventory-1  |       Writing value of type 'String' as Json.
+inventory-1  | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+gateway-1    | 2026/12/04 19:50:18 [notice] 1#1: start worker process 20
+inventory-1  |       Executed endpoint 'HTTP: POST /internal/products/{id:int}/movements => Move'
+gateway-1    | 2026/12/04 19:50:18 [notice] 1#1: start worker process 21
+inventory-1  | info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+gateway-1    | 2026/12/04 19:50:18 [notice] 1#1: start worker process 22
+inventory-1  |       Request finished HTTP/1.1 POST http://inventory:8080/internal/products/1/movements - 409 - application/json;+charset=utf-8 3.1367ms
+inventory-1  | info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+inventory-1  |       Request starting HTTP/1.1 GET http://inventory:8080/products - - -
+inventory-1  | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+inventory-1  |       Executing endpoint 'HTTP: GET /products => All'
+inventory-1  | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+inventory-1  |       Setting HTTP status code 200.
+inventory-1  | info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+inventory-1  |       Writing value of type 'List`1' as Json.
+inventory-1  | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+inventory-1  |       Executed endpoint 'HTTP: GET /products => All'
+inventory-1  | info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+inventory-1  |       Request finished HTTP/1.1 GET http://inventory:8080/products - 200 - application/json;+charset=utf-8 1.0808ms
+gateway-1    | 2026/12/04 19:50:18 [notice] 1#1: start worker process 23
+gateway-1    | 172.19.0.1 - - [04/Dec/2026:19:50:19 +0000] "GET /health HTTP/1.1" 200 25 "-" "Python-urllib/3.14" "-"
+gateway-1    | 172.19.0.1 - - [04/Dec/2026:19:50:19 +0000] "POST /products HTTP/1.1" 201 65 "-" "Python-urllib/3.14" "-"
+gateway-1    | 172.19.0.1 - - [04/Dec/2026:19:50:19 +0000] "GET /products/1 HTTP/1.1" 200 65 "-" "Python-urllib/3.14" "-"
+gateway-1    | 172.19.0.1 - - [04/Dec/2026:19:50:19 +0000] "GET /products HTTP/1.1" 200 67 "-" "Python-urllib/3.14" "-"
+gateway-1    | 172.19.0.1 - - [04/Dec/2026:19:50:19 +0000] "PUT /products/1 HTTP/1.1" 200 67 "-" "Python-urllib/3.14" "-"
+gateway-1    | 172.19.0.1 - - [04/Dec/2026:19:50:19 +0000] "POST /movements HTTP/1.1" 200 48 "-" "Python-urllib/3.14" "-"
+gateway-1    | 172.19.0.1 - - [04/Dec/2026:19:50:19 +0000] "POST /movements HTTP/1.1" 200 49 "-" "Python-urllib/3.14" "-"
+gateway-1    | 172.19.0.1 - - [04/Dec/2026:19:50:19 +0000] "POST /movements HTTP/1.1" 409 37 "-" "Python-urllib/3.14" "-"
+gateway-1    | 172.19.0.1 - - [04/Dec/2026:19:50:19 +0000] "POST /reports HTTP/1.1" 201 191 "-" "Python-urllib/3.14" "-"
+reports-1    |       Writing value of type '<>f__AnonymousType1`4' as Json.
+reports-1    | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+reports-1    |       Executed endpoint 'HTTP: POST /reports'
+reports-1    | info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+reports-1    |       Request finished HTTP/1.1 POST http://reports:8080/reports - 201 - application/json;+charset=utf-8 82.4955ms
+db-1         | 2026-12-04 19:50:15.925 UTC [1] LOG:  database system is ready to accept connections
+movements-1  | info: System.Net.Http.HttpClient.inventory.LogicalHandler[101]
+movements-1  |       End processing HTTP request after 3.5191ms - 409
+movements-1  | info: Microsoft.AspNetCore.Http.Result.ContentResult[1]
+movements-1  |       Setting HTTP status code 409.
+movements-1  | info: Microsoft.AspNetCore.Http.Result.ContentResult[2]
+movements-1  |       Write content with HTTP Response ContentType of application/json
+movements-1  | info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+movements-1  |       Executed endpoint 'HTTP: POST /movements'
+movements-1  | info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+movements-1  |       Request finished HTTP/1.1 POST http://movements:8080/movements - 409 37 application/json 3.8438ms
+$ docker compose -p warehouse-check-cebf462c -f docker-compose.yml down
+ Container warehouse-check-cebf462c-gateway-1 Stopping 
+ Container warehouse-check-cebf462c-gateway-1 Stopped 
+ Container warehouse-check-cebf462c-gateway-1 Removing 
+ Container warehouse-check-cebf462c-gateway-1 Removed 
+ Container warehouse-check-cebf462c-movements-1 Stopping 
+ Container warehouse-check-cebf462c-reports-1 Stopping 
+ Container warehouse-check-cebf462c-reports-1 Stopped 
+ Container warehouse-check-cebf462c-reports-1 Removing 
+ Container warehouse-check-cebf462c-movements-1 Stopped 
+ Container warehouse-check-cebf462c-movements-1 Removing 
+ Container warehouse-check-cebf462c-reports-1 Removed 
+ Container warehouse-check-cebf462c-movements-1 Removed 
+ Container warehouse-check-cebf462c-inventory-1 Stopping 
+ Container warehouse-check-cebf462c-inventory-1 Stopped 
+ Container warehouse-check-cebf462c-inventory-1 Removing 
+ Container warehouse-check-cebf462c-inventory-1 Removed 
+ Container warehouse-check-cebf462c-db-1 Stopping 
+ Container warehouse-check-cebf462c-db-1 Stopped 
+ Container warehouse-check-cebf462c-db-1 Removing 
+ Container warehouse-check-cebf462c-db-1 Removed 
+ Network warehouse-check-cebf462c_app Removing 
+ Network warehouse-check-cebf462c_storage Removing 
+ Network warehouse-check-cebf462c_app Removed 
+ Network warehouse-check-cebf462c_storage Removed
+$ docker compose -p warehouse-check-cebf462c -f docker-compose.yml up -d
+ Network warehouse-check-cebf462c_app Creating 
+ Network warehouse-check-cebf462c_app Created 
+ Network warehouse-check-cebf462c_storage Creating 
+ Network warehouse-check-cebf462c_storage Created 
+ Container warehouse-check-cebf462c-db-1 Creating 
+ Container warehouse-check-cebf462c-db-1 Created 
+ Container warehouse-check-cebf462c-inventory-1 Creating 
+ Container warehouse-check-cebf462c-inventory-1 Created 
+ Container warehouse-check-cebf462c-reports-1 Creating 
+ Container warehouse-check-cebf462c-movements-1 Creating 
+ Container warehouse-check-cebf462c-movements-1 Created 
+ Container warehouse-check-cebf462c-reports-1 Created 
+ Container warehouse-check-cebf462c-gateway-1 Creating 
+ Container warehouse-check-cebf462c-gateway-1 Created 
+ Container warehouse-check-cebf462c-db-1 Starting 
+ Container warehouse-check-cebf462c-db-1 Started 
+ Container warehouse-check-cebf462c-db-1 Waiting 
+ Container warehouse-check-cebf462c-db-1 Healthy 
+ Container warehouse-check-cebf462c-inventory-1 Starting 
+ Container warehouse-check-cebf462c-inventory-1 Started 
+ Container warehouse-check-cebf462c-reports-1 Starting 
+ Container warehouse-check-cebf462c-movements-1 Starting 
+ Container warehouse-check-cebf462c-movements-1 Started 
+ Container warehouse-check-cebf462c-reports-1 Started 
+ Container warehouse-check-cebf462c-gateway-1 Starting 
+ Container warehouse-check-cebf462c-gateway-1 Started
+GET /products/1  
+HTTP 200  {"id":1,"name":"USB-C cable","quantity":13,"unit":"pcs"}
+GET /reports/3e7d4b1e-dbe5-427c-a188-a5eb478f6c6e  
+HTTP 200  {"id":"3e7d4b1e-dbe5-427c-a188-a5eb478f6c6e","createdAt":"2026-12-04T19:50:19.3491417+00:00","productCount":1,"products":[{"id":1,"name":"USB-C cable","quantity":13,"unit":"pcs"}]}
+DELETE /products/1  
+HTTP 204  
+GET /products/1  
+HTTP 404  
+$ docker compose -p warehouse-check-cebf462c -f docker-compose.yml ps
+NAME                                   IMAGE                                COMMAND                  SERVICE     CREATED         STATUS                   PORTS
+warehouse-check-cebf462c-db-1          postgres:16                          "docker-entrypoint.s…"   db          5 seconds ago   Up 5 seconds (healthy)   5432/tcp
+warehouse-check-cebf462c-gateway-1     nginx:stable-alpine                  "/docker-entrypoint.…"   gateway     5 seconds ago   Up 1 second              80/tcp, 127.0.0.1:37699->8080/tcp
+warehouse-check-cebf462c-inventory-1   warehouse-check-cebf462c-inventory   "dotnet Inventory.dll"   inventory   5 seconds ago   Up 1 second              8080/tcp
+warehouse-check-cebf462c-movements-1   warehouse-check-cebf462c-movements   "dotnet Movements.dll"   movements   5 seconds ago   Up 1 second              8080/tcp
+warehouse-check-cebf462c-reports-1     warehouse-check-cebf462c-reports     "dotnet Reports.dll"     reports     5 seconds ago   Up 1 second              8080/tcp
+PASS: CRUD, receipt, issue, refusal of excessive issue, report and persistence.
+$ docker compose -p warehouse-check-cebf462c -f docker-compose.yml down --volumes
+ Container warehouse-check-cebf462c-gateway-1 Stopping 
+ Container warehouse-check-cebf462c-gateway-1 Stopped 
+ Container warehouse-check-cebf462c-gateway-1 Removing 
+ Container warehouse-check-cebf462c-gateway-1 Removed 
+ Container warehouse-check-cebf462c-movements-1 Stopping 
+ Container warehouse-check-cebf462c-reports-1 Stopping 
+ Container warehouse-check-cebf462c-movements-1 Stopped 
+ Container warehouse-check-cebf462c-movements-1 Removing 
+ Container warehouse-check-cebf462c-reports-1 Stopped 
+ Container warehouse-check-cebf462c-reports-1 Removing 
+ Container warehouse-check-cebf462c-movements-1 Removed 
+ Container warehouse-check-cebf462c-reports-1 Removed 
+ Container warehouse-check-cebf462c-inventory-1 Stopping 
+ Container warehouse-check-cebf462c-inventory-1 Stopped 
+ Container warehouse-check-cebf462c-inventory-1 Removing 
+ Container warehouse-check-cebf462c-inventory-1 Removed 
+ Container warehouse-check-cebf462c-db-1 Stopping 
+ Container warehouse-check-cebf462c-db-1 Stopped 
+ Container warehouse-check-cebf462c-db-1 Removing 
+ Container warehouse-check-cebf462c-db-1 Removed 
+ Volume warehouse-check-cebf462c_report_files Removing 
+ Volume warehouse-check-cebf462c_db_data Removing 
+ Network warehouse-check-cebf462c_app Removing 
+ Network warehouse-check-cebf462c_storage Removing 
+ Volume warehouse-check-cebf462c_report_files Removed 
+ Network warehouse-check-cebf462c_storage Removed 
+ Network warehouse-check-cebf462c_app Removed 
+ Volume warehouse-check-cebf462c_db_data Removed
